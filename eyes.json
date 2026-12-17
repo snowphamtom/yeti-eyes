@@ -1,0 +1,12 @@
+{
+  "youtube": {
+    "handle": "@Taylor-b7h3g",
+    "channel_id": "UCBz99cZilNs-3ftYpLUMRqg",
+    "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBz99cZilNs-3ftYpLUMRqg"
+  },
+  "pinterest": {
+    "username": "yetimonstersink",
+    "url": "https://www.pinterest.com/yetimonstersink/",
+    "note": "Boards indexed from sources/pinterest_export.json or pinterest_boards.txt when present. No login scraping."
+  }
+}

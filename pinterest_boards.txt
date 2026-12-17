@@ -1,0 +1,2 @@
+# One public board URL per line, e.g.
+# https://www.pinterest.com/yetimonstersink/<board>/
