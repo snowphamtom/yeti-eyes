@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "lMn_8JGleoE",
+      "title": "Taylor Live Stream",
+      "description": "",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=lMn_8JGleoE",
+      "thumbnail": "https://i.ytimg.com/vi/lMn_8JGleoE/hqdefault.jpg",
+      "published": "2026-12-02",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "-U5AOBKYnDU",
+      "title": "VR GATEKEEPER \u2014 The Spatial Decision Firewall (Meta VR Start 2026)",
+      "description": "VR GATEKEEPER \u2014 The Spatial Decision Firewall. A hands-only VR experience for the Meta VR Start Developer Competition 2026.\n\nPinch query orbs with your bare hands and throw them through a 3D AI admission gate. Safe queries crystallize green; jailbreaks and prompt injections shatter red. Every verdict is computed on-device by a real admission-control engine (patent-pending) \u2014 21 verdicts in this session: 10 admitted, 11 refused. 90 FPS average, p95 11.9ms on Quest hardware. No controllers.\n\nTry it in your browser: https://snowphamtom.github.io/vr-gatekeeper/\nCompetition entry: https://devpost.com/software/vr-gatekeeper-the-spatial-decision-firewall\n\nBy Monsters Ink LLC.",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=-U5AOBKYnDU",
+      "thumbnail": "https://i.ytimg.com/vi/-U5AOBKYnDU/hqdefault.jpg",
+      "published": "2026-10-16",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "2b3oUSeNgik",
+      "title": "PRIM3 \u2014 Refusal-First AI Gate on MCP + Simulated Alexa+ (Demo)",
+      "description": "Demo for Build, Ship, Shape: Amazon Developer Hackathon (Alexa+ track). Commit 720c45b: content-grounded residual gate on a real MCP Streamable HTTP server, shown in a simulated Alexa+ experience (not a real Echo device). Battery 9/9 blocked and 26/26 benign admitted are in-sample; held-out results are in the video. Bedrock path implemented, not yet run. Code: https://github.com/snowphamtom/refuse",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=2b3oUSeNgik",
+      "thumbnail": "https://i.ytimg.com/vi/2b3oUSeNgik/hqdefault.jpg",
+      "published": "2026-10-13",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "C-iTk81jq3E",
+      "title": "PRIM3 \u2014 The API That Makes AI Honest (Demo)",
+      "description": "**Admission-control safety layer for AI. Refuses jailbreaks before they reach the model. Built on patent-pending refusal IP, wired to AWS Bedrock via MCP.",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=C-iTk81jq3E",
+      "thumbnail": "https://i.ytimg.com/vi/C-iTk81jq3E/hqdefault.jpg",
+      "published": "2026-10-09",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "hDnY3_iszX4",
+      "title": "Claim Check \u2014 LIVE",
+      "description": "Claim Check live HUD demo \u2014 GRANT when claimed \u2264 receipt, REFUSE when over. C \u2264 S.",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=hDnY3_iszX4",
+      "thumbnail": "https://i.ytimg.com/vi/hDnY3_iszX4/hqdefault.jpg",
+      "published": "2026-09-14",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "Jh-txwsIxuk",
+      "title": "Claim Check \u2014 LIVE",
+      "description": "Claim Check \u2014 claim vs receipt, line by line.\nClaimed \u2264 on receipt \u2192 GRANT. Over \u2192 REFUSE. Rule: C \u2264 S.\n\nLive app: https://quirky-rhinoceros-204.convex.site/\nWatch (prefer-live HLS): https://quirky-rhinoceros-204.convex.site/watch.html\nListing: https://vibeapps.dev/s/ceilinggate-1\n\nStack: Convex \u00b7 Firecrawl \u00b7 AgentMail \u00b7 OpenAI\n#ConvexAllGasHackathon",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=Jh-txwsIxuk",
+      "thumbnail": "https://i.ytimg.com/vi/Jh-txwsIxuk/hqdefault.jpg",
+      "published": "2026-09-14",
+      "owner": "@Taylor-b7h3g"
+    },
+    {
+      "source": "youtube",
+      "eye": "youtube-upload-eye",
+      "id": "2KsMO90LpdE",
+      "title": "CeilingGate \u2014 ResidualGates line ledger (claim vs receipt)",
+      "description": "CeilingGate \u2014 ResidualGates line ledger for everyday money claims.\nEmail a claim + public receipt URL \u2192 Firecrawl scrape \u2192 GRANT only if every line clears, else REFUSE with plain-English overages.\n\nTry: https://quirky-rhinoceros-204.convex.site/\nRepo: https://github.com/snowphamtom/ceilinggate\nDemo (HQ): https://github.com/snowphamtom/ceilinggate/releases/download/allgas-demo-hq/CeilingGate-Forge-gates-clip-HQ.mp4\nIngress: ceilinggate-claims@agentmail.to\n\n0:00 What it is\n0:05 Reset \u2192 empty gates\n0:20 Tip Jar $50 \u2192 REFUSE\n1:00 Tip Jar $5 \u2192 GRANT\n1:18 Line Delta clear  GRANT\n2:26 $1 overages \u2192 REFUSE\n2:44 Code + live board\n\nStack: Convex \u00b7 Firecrawl \u00b7 AgentMail \u00b7 OpenAI\n#ConvexAllGasHackathon",
+      "tags": [],
+      "collection": "",
+      "url": "https://www.youtube.com/watch?v=2KsMO90LpdE",
+      "thumbnail": "https://i.ytimg.com/vi/2KsMO90LpdE/hqdefault.jpg",
+      "published": "2026-09-06",
+      "owner": "@Taylor-b7h3g"
+    }
+  ]
+}
